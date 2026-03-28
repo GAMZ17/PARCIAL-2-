@@ -1,0 +1,212 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Verdana', Geneva, sans-serif;
+}
+
+body {
+    background-color: #F0F8FF; 
+    color: #333333;
+    padding: 40px; 
+    margin: 20px;  
+    line-height: 1.6;
+}
+
+
+h1 {
+    color: navy;
+    border-bottom: 3px solid #FF6347; 
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+
+h2 {
+    color: navy;
+    background-color: rgba(255, 99, 71, 0.1);
+    padding: 10px;
+    border-left: 5px solid #FF6347;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: navy;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+p {
+    margin-bottom: 15px;
+    text-align: justify; 
+}
+
+
+ol {
+    margin-left: 40px;
+    margin-bottom: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+a {
+    color: #1e90ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #FF6347;
+    text-decoration: underline;
+}
+
+
+img {
+    border: 4px solid navy;
+    padding: 5px;
+    background-color: white;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    display: block;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Verdana', Geneva, sans-serif;
+}
+
+body {
+    background-color: #F0F8FF;
+    color: #333333;
+    padding: 40px;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+
+h1, .titulo-seccion {
+    color: navy;
+    border-bottom: 3px solid #FF6347;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+h2, h3 {
+    color: navy;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+
+.tabla-habilidades {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 2px solid navy;
+    margin-bottom: 30px;
+}
+
+.tabla-habilidades th {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #cccccc;
+}
+
+.tabla-habilidades td {
+    padding: 15px;
+    border: 1px solid #cccccc;
+}
+
+.tabla-habilidades tr:hover {
+    background-color: #f9f9f9;
+}
+
+.tabla-habilidades td:first-child {
+    font-weight: bold;
+    color: navy;
+    border-left: 8px solid #FF6347;
+}
+
+
+a {
+    color: #1e90ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #FF6347;
+    text-decoration: underline;
+}
+
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+ul, ol {
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+img {
+    border: 3px solid navy;
+    padding: 5px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+
+form {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 500px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid navy;
+    border-radius: 4px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid #FF6347;
+    background-color: #fffaf0;
+}
